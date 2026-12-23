@@ -3,9 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6d28d9">
+<meta name="description" content="新社会人のための、ふるさと納税のしくみ・上限額・始め方がわかるクイズと読みもの。年収から寄付の上限のめやすも計算できます。">
+<!-- LINEやSNSでURLを送ったときに出る、題名・説明・画像（OGP） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ふるさと納税クイズ">
+<meta property="og:title" content="ふるさと納税クイズ">
+<meta property="og:description" content="新社会人のための、ふるさと納税のしくみ・上限額・始め方がわかるクイズと読みもの。年収から寄付の上限のめやすも計算できます。">
+<meta property="og:url" content="https://ivyc259005kaku.github.io/furusato-quiz/">
+<meta property="og:image" content="https://ivyc259005kaku.github.io/furusato-quiz/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- ホーム画面に追加したときのアイコンと名前 -->
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="ふるさと納税">
+<link rel="manifest" href="manifest.webmanifest">
 <title>ふるさと納税クイズ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<!-- サイトのアイコン（ないとブラウザが favicon.ico を探して 404 エラーになる） -->
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="stylesheet" href="css/theme.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -24,26 +43,28 @@
 <section class="view" id="v-learn"><div class="wrap">
   <div id="toc"></div>
   <div id="reader" hidden>
-    <div class="crumb"><button class="back" data-go="learn">← 目次</button><span id="crumbT"></span></div>
+    <div class="crumb"><button class="back" data-go="learn">目次へ</button></div>
+    <span class="chl" id="crumbT"></span>
+    <h2 class="ltitle" id="ltitle" hidden></h2>
     <div class="flow" id="flow" hidden>
     <svg viewBox="0 0 520 210" role="img" aria-label="寄付すると返礼品が届き、寄付した分が税金から差し引かれる流れ">
       <defs>
         <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".15"/></filter>
-        <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ee7e96"/></marker>
-        <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4f9e98"/></marker>
+        <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--a)"/></marker>
+        <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--p)"/></marker>
       </defs>
       <g filter="url(#sh)">
         <rect x="10" y="60" width="130" height="90" rx="16" fill="var(--bg)"/>
         <rect x="380" y="20" width="130" height="80" rx="16" fill="var(--bg)"/>
         <rect x="380" y="120" width="130" height="80" rx="16" fill="var(--bg)"/>
       </g>
-      <circle cx="75" cy="88" r="15" fill="#00404c"/><rect x="52" y="105" width="46" height="24" rx="12" fill="#00404c"/>
+      <circle cx="75" cy="88" r="15" fill="var(--p)"/><rect x="52" y="105" width="46" height="24" rx="12" fill="var(--p)"/>
       <text x="445" y="65" text-anchor="middle" font-size="14" font-weight="900" fill="var(--ink)">寄付先の自治体</text>
       <text x="445" y="152" text-anchor="middle" font-size="14" font-weight="900" fill="var(--ink)">国・住んでいる市</text>
       <text x="445" y="176" text-anchor="middle" font-size="12" fill="var(--sub)">税金から差し引く</text>
-      <path class="draw" pathLength="1" d="M145 88C250 60 300 50 375 55" stroke="#ee7e96" stroke-width="4" fill="none" marker-end="url(#a)"/>
-      <path class="draw" style="--d:.5s" pathLength="1" d="M375 75C300 95 230 105 148 112" stroke="#4f9e98" stroke-width="3" fill="none" marker-end="url(#b)"/>
-      <path class="draw" style="--d:.9s" pathLength="1" d="M375 160C290 160 220 150 148 135" stroke="#4f9e98" stroke-width="3" fill="none" marker-end="url(#b)"/>
+      <path class="draw" pathLength="1" d="M145 88C250 60 300 50 375 55" stroke="var(--a)" stroke-width="4" fill="none" marker-end="url(#a)"/>
+      <path class="draw" style="--d:.5s" pathLength="1" d="M375 75C300 95 230 105 148 112" stroke="var(--p)" stroke-width="3" fill="none" marker-end="url(#b)"/>
+      <path class="draw" style="--d:.9s" pathLength="1" d="M375 160C290 160 220 150 148 135" stroke="var(--p)" stroke-width="3" fill="none" marker-end="url(#b)"/>
       <text class="pop" x="255" y="44" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">① 寄付 3万円</text>
       <text class="pop" style="--d:.6s" x="255" y="118" text-anchor="middle" font-size="13" fill="var(--ink)">② 返礼品</text>
       <text class="pop" style="--d:1s" x="255" y="178" text-anchor="middle" font-size="13" fill="var(--ink)">③ 28,000円 差し引き</text>
@@ -57,6 +78,7 @@
 
 <!-- ===== クイズ ===== -->
 <section class="view" id="v-quiz" hidden><div class="wrap">
+  <div id="qtop" class="qtop"></div>
   <div class="chips" id="quizTabs"></div>
   <div id="quizBox"></div>
 </div></section>
@@ -64,9 +86,20 @@
 <!-- ===== 上限 ===== -->
 <section class="view" id="v-limit" hidden><div class="wrap">
   <div class="calc">
-    <label for="inc">年収（額面・給与のみ）: <span class="num" id="incTxt"></span></label>
-    <input type="range" id="inc" min="100" max="800" step="10" value="300">
-    <div class="note" style="margin-bottom:6px">新卒1年目は、4〜12月の給与＋卒業した年の1〜3月のバイト収入。</div>
+    <div class="incrow"><label for="incN">年収（額面・給与のみ）</label><span class="incbox"><input type="number" id="incN" min="100" max="800" step="1" inputmode="numeric" aria-describedby="incHelp"><span>万円</span></span></div>
+    <input type="range" id="inc" min="100" max="800" step="10" value="300" aria-label="年収（万円）をつまみで選ぶ">
+    <p class="note" id="incHelp" style="margin:0 0 6px">数字を入れるか、つまみを動かします（100〜800万円）。</p>
+    <details class="more y1"><summary>新卒1年目の年収を計算する</summary>
+     <div class="y1g">
+      <label>月給（額面）<span class="incbox"><input type="number" id="y1m" min="0" max="100" step="0.1" inputmode="decimal" value="22"><span>万円</span></span></label>
+      <label>入社した月<span class="incbox"><input type="number" id="y1s" min="1" max="12" step="1" inputmode="numeric" value="4"><span>月</span></span></label>
+      <label>今年のボーナス（合計）<span class="incbox"><input type="number" id="y1b" min="0" max="300" step="0.1" inputmode="decimal" value="0"><span>万円</span></span></label>
+      <label>1〜3月のバイト代（合計）<span class="incbox"><input type="number" id="y1p" min="0" max="300" step="0.1" inputmode="decimal" value="0"><span>万円</span></span></label>
+     </div>
+     <p class="y1out" id="y1out" aria-live="polite"></p>
+     <button type="button" class="y1btn" id="y1go">この年収で計算する</button>
+     <p class="note" style="margin:6px 0 0">月給×働いた月数＋ボーナス＋バイト代で計算します。交通費（通勤手当）は入れません。</p>
+    </details>
     <div class="frow"><span class="fl">配偶者</span><select id="sp"><option value="0">いない・共働き</option><option value="1">いる（収入なし）</option></select></div>
     <div class="frow"><span class="fl">15歳以下の子</span><div class="step" data-k="k0"></div></div>
     <div class="frow"><span class="fl">16〜18歳の子</span><div class="step" data-k="k1"></div></div>
@@ -87,7 +120,7 @@
 <!-- ===== 用語・出典 ===== -->
 <section class="view" id="v-about" hidden><div class="wrap">
   <h2>このアプリについて</h2>
-  <p>新社会人が、税金とふるさと納税のしくみを一般的な知識として学ぶためのアプリです。<b>2026年12月7日時点の制度</b>にもとづいています。ふるさと納税と税金のルールは毎年のように変わるので、実際に手続きをするときは下の出典で最新情報を確認してください。</p>
+  <p>新社会人が、ふるさと納税のしくみを一般的な知識として学ぶためのアプリです。<b>2026年12月時点の制度</b>にもとづいています。ふるさと納税と税金のルールは毎年のように変わるので、実際に手続きをするときは下の出典で最新情報を確認してください。</p>
   <p class="note">このアプリは個別の税務相談には対応していません。あなたの状況での判断は、税務署・市区町村・税理士にご相談ください。</p>
   <h2>出典・参考資料</h2>
   <ol class="srcs" id="srcList"></ol>
@@ -113,6 +146,7 @@
 </aside>
 
 
+<script src="js/config.js"></script>
 <script src="js/sources.js"></script>
 <script src="js/glossary.js"></script>
 <script src="js/lessons.js"></script>

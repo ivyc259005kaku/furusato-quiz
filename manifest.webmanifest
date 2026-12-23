@@ -1,0 +1,28 @@
+{
+ "name": "ふるさと納税クイズ",
+ "short_name": "ふるさと納税",
+ "description": "新社会人のための、ふるさと納税のしくみ・上限額・始め方がわかるクイズと読みもの。年収から寄付の上限のめやすも計算できます。",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#6d28d9",
+ "lang": "ja",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
